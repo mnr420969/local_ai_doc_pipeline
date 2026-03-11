@@ -1,0 +1,14 @@
+High-Tech Solutions Inc.
+1234 Editor Lane
+
+INVOICE
+Invoice Number: INV-9908
+Date of Issue: 2026-04-10
+
+Description of Services:
+- Backend API Development: $500.00
+- Database Optimization: $650.25
+
+Total Amount Due: 1150.25
+
+Thank you for your business!

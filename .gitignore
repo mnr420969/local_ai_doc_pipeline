@@ -1,0 +1,14 @@
+# Ignore the python system cache
+__pycache__/
+
+# Ignore the actual data and logs
+pipeline.db
+pipeline.log
+
+# Ignore the physical document folders
+input_docs/
+processed_docs/
+error_docs/
+
+# Ignore virtual environments
+ai_env/
